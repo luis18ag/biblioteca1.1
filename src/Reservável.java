@@ -1,0 +1,3 @@
+interface Reservavel {
+    void reservar();
+}
